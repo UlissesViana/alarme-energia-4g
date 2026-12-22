@@ -12,7 +12,7 @@
   "sem_comunicacao_s": 120,
   "whats_reenvio_s": 60,
 
-  "confirmar_energia_s": 10,
+  "confirmar_energia_s": 30,
   "limiar_energia_v": 3.4,
   "repetir_falta_min": 30,
   "bateria_baixa_v": 3.5,
