@@ -11,6 +11,11 @@
   "agrupar_max_s": 30,
   "sem_comunicacao_s": 120,
   "whats_reenvio_s": 60,
+  "sms_reserva_s": 180,
+
+  "seco_alarme_s": 600,
+  "seco_inicio_h": 7,
+  "seco_fim_h": 17,
 
   "confirmar_energia_s": 30,
   "limiar_energia_v": 3.4,

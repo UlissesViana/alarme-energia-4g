@@ -20,6 +20,10 @@ O GitHub pode levar até ~5 min para entregar a versão nova. Para aplicar na ho
 | `agrupar_max_s` | 30 | ... mas envia no máximo N s após o primeiro |
 | `sem_comunicacao_s` | 120 | placa sem enviar há N s = "sem comunicação" |
 | `whats_reenvio_s` | 60 | mensagem que falhou é tentada de novo em N s |
+| `sms_reserva_s` | 180 | se o WhatsApp não chegar em N s, manda SMS pelo chip (0 = sem SMS) |
+| `seco_alarme_s` | 600 | **sensor seco:** alarme se um sensor ficar sem água por N s dentro do horário (0 = desligado). Não depende do leitor de válvulas |
+| `seco_inicio_h` | 7 | sensor seco: hora em que a vigilância começa (0-23) |
+| `seco_fim_h` | 17 | sensor seco: hora em que a vigilância termina (17 = até 16:59; igual ao início = o dia todo) |
 | **Energia** | | |
 | `confirmar_energia_s` | 10 | a falta/volta da energia precisa durar N s para valer |
 | `limiar_energia_v` | 4.0 | abaixo desta tensão na entrada 5 V = sem energia |
