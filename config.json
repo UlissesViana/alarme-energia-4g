@@ -1,0 +1,27 @@
+{
+  "nome": "Fazenda Santa Rita",
+
+  "tempo_agua_s": 60,
+  "gotas_agua": 3,
+  "setores_chuva": 5,
+  "verifica_fechado_s": 60,
+  "rearme_seco_min": 10,
+
+  "agrupar_alarmes_s": 10,
+  "agrupar_max_s": 30,
+  "sem_comunicacao_s": 120,
+  "whats_reenvio_s": 60,
+
+  "confirmar_energia_s": 10,
+  "limiar_energia_v": 4.0,
+  "repetir_falta_min": 30,
+  "bateria_baixa_v": 3.5,
+  "aviso_diario_hora": 8,
+
+  "ts_setores_s": 30,
+  "ts_outros_min": 5,
+  "ts_minimo_s": 15,
+  "ts_espera_falha_s": 60,
+
+  "buscar_config_min": 10
+}
