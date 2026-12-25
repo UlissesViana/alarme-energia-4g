@@ -37,3 +37,20 @@ O GitHub pode levar até ~5 min para entregar a versão nova. Para aplicar na ho
 | `ts_espera_falha_s` | 60 | após uma falha de envio, espera N s |
 | **Geral** | | |
 | `buscar_config_min` | 10 | de quantos em quantos minutos a LilyGO busca este arquivo |
+
+## Atualização do firmware pelo 4G
+
+A pasta `firmware/` guarda o `firmware.bin` da LilyGO. O `config.json` anuncia qual versão está lá:
+
+| chave | o que é |
+|---|---|
+| `fw_versao` | versão do `firmware/firmware.bin` (ex.: `"0.6.1"`) |
+| `fw_tamanho` | tamanho do arquivo em bytes |
+| `fw_md5` | MD5 do arquivo (a LilyGO confere antes de trocar) |
+
+Quando `fw_versao` é diferente da versão que está rodando, a LilyGO baixa o arquivo pelo 4G (2 a 5 min), confere tamanho e MD5, grava e reinicia.
+A versão nova precisa conseguir acessar o GitHub pelo 4G em até 15 min (e não pode reiniciar 3 vezes seguidas); senão a placa volta sozinha para a versão anterior e avisa no WhatsApp.
+Falhas no download são tentadas de novo a cada 30 min (até 3 vezes por versão). Também dá para mandar atualizar na página web (Atualizar firmware → Atualizar pelo 4G agora) ou com o comando `fw 4g`.
+
+Para publicar uma versão nova: troque `FW_VERSION` no código, compile, copie o `firmware.bin` para `firmware/` e atualize as três chaves acima **no mesmo commit**.
+O firmware não contém chaves nem telefones (ficam só na memória da placa).
